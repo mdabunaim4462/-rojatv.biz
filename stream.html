@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+  <!-- Título y Metadatos Dinámicos del Partido -->
+  <title id="streamPageTitle">Ver en Directo HD | Roja Directa TV - Tarjeta Roja</title>
+  <meta name="title" id="streamMetaTitle" content="Ver en Directo HD | Roja Directa TV - Tarjeta Roja">
+  <meta name="description" id="streamMetaDesc"
+    content="Disfruta del partido en calidad HD con múltiples servidores en Roja Directa TV. Chat en vivo, señal verificada y emisoras oficiales en Tarjeta Roja TV y Pirlo TV.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://rojatv.biz/stream">
+  <meta property="og:url" content="https://rojatv.biz/stream">
+  <meta property="og:type" content="video.other">
+  <meta property="og:site_name" content="Roja Directa TV En Vivo | Tarjeta Roja TV Online | Pirlo TV">
+  <meta property="og:image" content="https://rojatv.biz/images/favicon.svg">
+
+  <meta name="theme-color" content="#0d1b33">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/favicon.svg">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Popunder Ad -->
+  <script src="https://avegogglerequest.com/31/e8/3e/31e83ecb64acd411d169980d04c3ffbb.js"></script>
+</head>
+
+<body class="stream-page-body">
+  <!-- Cabecera del Reproductor -->
+  <header class="site-header stream-header">
+    <div class="header-fluid-inner stream-nav-container">
+      <div class="stream-nav-left" style="display: flex; align-items: center; gap: 14px;">
+        <a href="/" class="btn-back-agenda" aria-label="Volver a la Agenda">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span>Agenda de Hoy</span>
+        </a>
+
+        <a href="/" class="site-brand" aria-label="Roja Directa Inicio">
+          <span class="site-brand-icon" aria-hidden="true"></span>
+          <span class="site-brand-text">Roja Directa</span>
+        </a>
+      </div>
+
+      <div class="stream-nav-right">
+        <button type="button" class="btn-back-agenda" id="shareStreamBtn" title="Compartir Partido">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Compartir</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ad: Leaderboard 728x90 (hidden on mobile) -->
+  <div style="margin:16px 0;display:none;" class="ad-leaderboard-desktop">
+    <div style="margin:0 auto;overflow:hidden;width:728px;height:90px;max-width:100%;">
+      <script>atOptions = { 'key': '46f04a69245e211700c2d004c5570bcf', 'format': 'iframe', 'height': 90, 'width': 728, 'params': {} };</script>
+      <script src="https://avegogglerequest.com/46f04a69245e211700c2d004c5570bcf/invoke.js"></script>
+    </div>
+  </div>
+  <style>@media screen and (min-width:769px){.ad-leaderboard-desktop{display:block!important;}}</style>
+
+  <!-- Ad: Side ads fixed on desktop -->
+  <div class="ad-side-left" style="display:none;position:fixed;left:2px;top:50%;z-index:40;transform:translateY(-50%);">
+    <div style="overflow:hidden;width:160px;height:600px;">
+      <script>atOptions = { 'key': 'bb31d41d5176690f458efeab53bf545d', 'format': 'iframe', 'height': 600, 'width': 160, 'params': {} };</script>
+      <script src="https://avegogglerequest.com/bb31d41d5176690f458efeab53bf545d/invoke.js"></script>
+    </div>
+  </div>
+  <div class="ad-side-right" style="display:none;position:fixed;right:2px;top:50%;z-index:40;transform:translateY(-50%);">
+    <div style="overflow:hidden;width:160px;height:300px;">
+      <script>atOptions = { 'key': 'a947d15db9693e5e17c6e889368f3472', 'format': 'iframe', 'height': 300, 'width': 160, 'params': {} };</script>
+      <script src="https://avegogglerequest.com/a947d15db9693e5e17c6e889368f3472/invoke.js"></script>
+    </div>
+  </div>
+  <style>@media screen and (min-width:1280px){.ad-side-left,.ad-side-right{display:block!important;}}</style>
+
+  <!-- Contenido Principal del Partido -->
+  <main class="container" style="padding-top: 10px;">
+
+    <!-- Banner con Detalles del Partido -->
+    <section class="stream-match-banner">
+      <div class="match-meta-tags">
+        <span class="pill-live-glow" id="streamStatusBadge">
+          <span class="live-indicator-dot" style="background:#fff; box-shadow:none;"></span>
+          EN DIRECTO
+        </span>
+        <span class="pill-league-tag" id="streamLeagueTitle">Fútbol • Competición Oficial</span>
+        <span class="pill-time-tag" id="streamTimeInfo">Hoy • En Vivo</span>
+      </div>
+
+      <div class="stream-match-teams-box">
+        <!-- Equipo Local -->
+        <div class="stream-team-card">
+          <div class="team-badge-circle" id="team1LogoWrap">
+            <span id="team1Fallback">E1</span>
+          </div>
+          <h1 class="stream-team-title" id="team1NameTitle">Equipo Local</h1>
+        </div>
+
+        <!-- Separador VS -->
+        <div class="stream-vs-circle">
+          <span>VS</span>
+        </div>
+
+        <!-- Equipo Visitante -->
+        <div class="stream-team-card">
+          <div class="team-badge-circle" id="team2LogoWrap">
+            <span id="team2Fallback">E2</span>
+          </div>
+          <h2 class="stream-team-title" id="team2NameTitle">Equipo Visitante</h2>
+        </div>
+      </div>
+
+      <!-- Quick Social Sharing Pills -->
+      <div class="stream-share-pills-row">
+        <span class="share-pills-label">Compartir con amigos:</span>
+        <button type="button" class="btn-share-pill whatsapp" id="shareWhatsAppBtn">
+          <span>💬</span> WhatsApp
+        </button>
+        <button type="button" class="btn-share-pill telegram" id="shareTelegramBtn">
+          <span>✈️</span> Telegram
+        </button>
+        <button type="button" class="btn-share-pill copy" id="shareCopyBtn">
+          <span>🔗</span> Copiar Enlace
+        </button>
+      </div>
+    </section>
+
+    <!-- Layout Grid: Reproductor y Chat en Directo -->
+    <section class="stream-grid-layout" id="playerLayoutGrid">
+
+      <!-- Columna del Reproductor -->
+      <div class="player-box-column">
+
+        <!-- Ad: Banner above video player (responsive) -->
+        <div class="ad-above-player" style="margin:0 0 10px 0;text-align:center;overflow:hidden;max-width:100%;">
+          <div id="ad-player-outer" style="margin:0 auto;overflow:hidden;width:100%;max-width:728px;height:90px;">
+            <div id="ad-player-inner" style="width:728px;height:90px;transform-origin:top left;">
+              <script>atOptions = { 'key': '46f04a69245e211700c2d004c5570bcf', 'format': 'iframe', 'height': 90, 'width': 728, 'params': {} };</script>
+              <script src="https://avegogglerequest.com/46f04a69245e211700c2d004c5570bcf/invoke.js"></script>
+            </div>
+          </div>
+        </div>
+        <script>(function(){function f(){var o=document.getElementById("ad-player-outer"),i=document.getElementById("ad-player-inner");if(!o||!i)return;var s=Math.min(1,o.clientWidth/728);i.style.transform="scale("+s+")";o.style.height=Math.round(90*s)+"px";}window.addEventListener("resize",f);window.addEventListener("load",f);f();setTimeout(f,800);setTimeout(f,2500);})();</script>
+
+        <!-- Visor del Reproductor 16:9 -->
+        <div class="player-viewport-wrap" id="videoContainer">
+          <iframe id="liveStreamIframe" src="about:blank" title="Emisión en Vivo de Tarjeta Roja"
+            allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen>
+          </iframe>
+
+          <!-- Capa de Carga -->
+          <div class="player-loader-overlay" id="streamPlayerLoader">
+            <div class="loading-spinner-circle"></div>
+            <span>Conectando con la señal en directo de Tarjeta Roja...</span>
+          </div>
+        </div>
+
+        <!-- Barra de Control y Servidores -->
+        <div class="player-controls-tray">
+          <div class="server-pills-bar">
+            <span class="server-bar-label">Señal:</span>
+            <button type="button" class="btn-server-choice active" id="server1Btn">Servidor 1 (Principal)</button>
+            <button type="button" class="btn-server-choice" id="server2Btn">Servidor 2 (HD 1080p)</button>
+            <button type="button" class="btn-server-choice" id="server3Btn">Servidor 3 (Móvil)</button>
+          </div>
+
+          <div class="player-aux-actions">
+            <button type="button" class="btn-player-aux" id="reloadVideoBtn" title="Recargar señal">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.3" />
+              </svg>
+              Recargar
+            </button>
+            <button type="button" class="btn-player-aux" id="theaterModeBtn" title="Modo Cine">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <line x1="16" y1="4" x2="16" y2="20"></line>
+              </svg>
+              Teatro
+            </button>
+            <button type="button" class="btn-player-aux" id="fullscreenVideoBtn" title="Pantalla Completa">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+              </svg>
+              Pantalla Completa
+            </button>
+          </div>
+        </div>
+
+        <!-- Tarjeta de Canales de Emisión -->
+        <div class="stream-tv-guide-card">
+          <h3>📺 Canales de Televisión y Emisoras Oficiales</h3>
+          <div class="channels-badge-list" id="streamTvGuidePills">
+            <span class="tv-channel-tag">Movistar Plus+ LaLiga</span>
+            <span class="tv-channel-tag">DAZN 1</span>
+            <span class="tv-channel-tag">ESPN Deportes</span>
+            <span class="tv-channel-tag">TUDN</span>
+          </div>
+        </div>
+
+        <!-- Consejos de Reproducción -->
+        <div class="article-callout-box" style="margin: 0; background: #10141d; border-color: var(--roja-red);">
+          <p style="font-size: 0.85rem; color: #d1d5db;">
+            <strong>💡 ¿Problemas de reproducción o cortes?</strong> Si el vídeo se detiene o tarda en cargar,
+            prueba alternar entre el <strong>Servidor 1</strong> y el <strong>Servidor 2</strong> en la barra superior o
+            pulsa el botón <strong>Recargar</strong>.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Barra Lateral: Chat de Aficionados en Vivo -->
+      <aside class="stream-chat-box" id="streamChatBox">
+        <div class="chat-box-header">
+          <div class="chat-title-wrap">
+            <span class="live-indicator-dot" style="width: 7px; height: 7px;"></span>
+            <span>Chat en Directo</span>
+          </div>
+          <div class="chat-header-actions">
+            <span class="chat-viewers-count" id="liveViewerCount">👁️ 16.420 viendo</span>
+            <button type="button" class="btn-toggle-chat" id="toggleChatBtn" title="Ocultar o Mostrar Chat">
+              Ocultar
+            </button>
+          </div>
+        </div>
+
+        <div class="chat-messages-scroll" id="chatMessages">
+          <!-- Mensajes dinámicos en español -->
+        </div>
+
+        <form class="chat-input-bar" id="chatInputForm">
+          <input type="text" id="chatMessageInput" class="chat-text-input" placeholder="Comenta la jugada..."
+            maxlength="150" autocomplete="off">
+          <button type="submit" class="btn-send-chat">Enviar</button>
+        </form>
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- Barra de Navegación Inferior Móvil (App Style) -->
+  <nav class="bottom-app-bar" aria-label="Navegación Móvil Rápida">
+    <a href="/" class="bottom-app-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+        <line x1="16" y1="2" x2="16" y2="6"></line>
+        <line x1="8" y1="2" x2="8" y2="6"></line>
+        <line x1="3" y1="10" x2="21" y2="10"></line>
+      </svg>
+      <span>Agenda</span>
+    </a>
+    <a href="/#agenda" class="bottom-app-btn active">
+      <span class="live-nav-indicator"></span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <circle cx="12" cy="12" r="10"></circle>
+        <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon>
+      </svg>
+      <span>En Vivo</span>
+    </a>
+    <button type="button" class="bottom-app-btn" id="streamShareBottomBtn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <circle cx="18" cy="5" r="3"></circle>
+        <circle cx="6" cy="12" r="3"></circle>
+        <circle cx="18" cy="19" r="3"></circle>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+      </svg>
+      <span>Compartir</span>
+    </button>
+    <a href="/#canales" class="bottom-app-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+        <polyline points="17 2 12 7 7 2"></polyline>
+      </svg>
+      <span>Canales</span>
+    </a>
+  </nav>
+
+  <!-- Notificación Toast Flotante -->
+  <div class="toast-alert" id="toastNotice">
+    <span id="toastNoticeText">Enlace del partido copiado al portapapeles.</span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">
+        ROJADIRECTA: Tarjeta Roja TV - Transmisión en Directo &copy; 2026.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Ad: Bottom Mobile Banner 728x90 -->
+  <div id="bottomMobileBanner" class="ad-bottom-mobile" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:rgba(17,17,17,0.95);text-align:center;padding:4px 0;backdrop-filter:blur(4px);">
+    <button onclick="document.getElementById('bottomMobileBanner').style.display='none'" style="position:absolute;top:-18px;right:8px;background:#333;color:#fff;border:none;border-radius:50%;width:22px;height:22px;font-size:14px;cursor:pointer;line-height:20px;">&times;</button>
+    <div id="ad-bb-outer-s" style="overflow:hidden;margin:0 auto;width:100%;max-width:728px;height:90px;">
+      <div id="ad-bb-inner-s" style="width:728px;height:90px;transform-origin:top left;">
+        <script>atOptions = { 'key': '46f04a69245e211700c2d004c5570bcf', 'format': 'iframe', 'height': 90, 'width': 728, 'params': {} };</script>
+        <script src="https://avegogglerequest.com/46f04a69245e211700c2d004c5570bcf/invoke.js"></script>
+      </div>
+    </div>
+  </div>
+  <script>(function(){function f(){var o=document.getElementById("ad-bb-outer-s"),i=document.getElementById("ad-bb-inner-s");if(!o||!i)return;var s=Math.min(1,o.clientWidth/728);i.style.transform="scale("+s+")";o.style.height=Math.round(90*s)+"px";}window.addEventListener("resize",f);window.addEventListener("load",f);f();setTimeout(f,800);setTimeout(f,2500);})();</script>
+  <style>@media screen and (max-width:768px){.ad-bottom-mobile{display:block!important;}}@media screen and (min-width:769px){.ad-bottom-mobile{display:none!important;}}</style>
+
+  <script src="stream.js"></script>
+  <!-- Histats.com  START  (aync)-->
+  <script type="text/javascript">var _Hasync= _Hasync|| [];
+    _Hasync.push(['Histats.start', '1,5063126,4,0,0,0,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function() {
+      var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+      hs.src = ('//s10.histats.com/js15_as.js');
+      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+    })();</script>
+  <noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?5063126&101" alt="web hit counter" border="0"></a></noscript>
+  <!-- Histats.com  END  -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b8bd8480170a4c30ade7d434d3dd8981","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>

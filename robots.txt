@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /.git/
+Disallow: /assets/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://rojatv.biz/sitemap.xml
